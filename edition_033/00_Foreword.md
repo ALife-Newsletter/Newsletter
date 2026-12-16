@@ -1,7 +1,9 @@
 # A word from the team
 
-This month is a deadlines-only edition, with one modification: the Humies contribution was inadvertently omitted from last month's newsletter, so it's in this one!
-Enjoy.
+Once again, December catches many of us by surprise! You would think we've got it by now, what with it happening every 12 months.
+The ALife Newsletter team wishes you all happy holidays if you have some days off, and productive deadline-catching if you don't. 
+
+In this edition, we bring you: INSERT WORDS HERE
 
 [Subscribe to the ALife Newsletter](https://forms.gle/QpQ68xhvSMt4wiv89)!
 Alternatively, you can register our [RSS feed](https://alife-newsletter.github.io/Newsletter/RSS.xml) to read the newsletter from the comfort of your favorite RSS reader! (Claus recommends [Liferea](https://lzone.de/liferea/))
