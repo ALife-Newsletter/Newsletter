@@ -6,7 +6,7 @@ I'll admit the title is alarming, but I'd like to bring two sad examples to the 
 
 The first is a book, published by the reputable publisher Springer. I won't put a direct link, because I think this book should not exist, but here is an image:
 
-![screencapture of a book titled ALife](images/badbook.png)
+![screencapture of a book titled Artificial Life](images/badbook.png)
 
 This book was written by someone with no relevant publications or credentials related to ALife, and does not appear to have been validated by an editor or even just checked for typos. It contains outright nonsense, such as unicorns as an example of "artificial life", does not engage with the ALife literature except for some recent papers, and conflates soft ALife with the entirety of the field.
 Yet, it preys on the name of our field, so that someone hearing about ALife and looking for an authoritative book might see this recent publication with the Springer seal of approval, pay a ridiculous amount of money, and conclude that the community is as shallow as this book.
