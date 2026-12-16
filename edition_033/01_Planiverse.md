@@ -2,7 +2,7 @@
 
 _Shared by Eleni Nisioti_
 
-![Image from the book](images/planiverse1.jpeg)
+![Image from the book: a black and white creature seems to be flying holding a balloon](images/planiverse1.jpeg)
 
 Imagine that your computer simulation suddenly gives rise to creatures who travel, build machines, think about their place in the universe, and even learn to speak your language. What would you do? Would you rush to tell the world, or study them in secret while your academic obligations quietly pile up? Would you dare to talk back?
 
