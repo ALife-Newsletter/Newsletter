@@ -1,8 +1,8 @@
 ## Book Recommendation - Planiverse by A.K. Dewdney
 
-_Shared by anonymous contributor_
+_Shared by Eleni Nisioti_
 
-![Image from the book](images/planiverse1.jpg)
+![Image from the book](images/planiverse1.jpeg)
 
 Imagine that your computer simulation suddenly gives rise to creatures who travel, build machines, think about their place in the universe, and even learn to speak your language. What would you do? Would you rush to tell the world, or study them in secret while your academic obligations quietly pile up? Would you dare to talk back?
 
