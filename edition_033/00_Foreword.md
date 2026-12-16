@@ -2,6 +2,7 @@
 
 Once again, December catches many of us by surprise! You would think we've got it by now, what with it happening every 12 months.
 The ALife Newsletter team wishes you all happy holidays if you have some days off, and productive deadline-catching if you don't. 
+**And if you have seen the new Wicker movie, please send us an ALifey review!**
 
 In this edition, we bring you: INSERT WORDS HERE
 
