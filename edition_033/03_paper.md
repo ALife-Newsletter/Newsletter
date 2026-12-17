@@ -1,5 +1,8 @@
 ## Paper Highlight - Modelling the emergence of open-ended cultural evolution (Winters & Charbonneau), Phil. Trans. B
 
+_Shared by: the team - Writeup: Imy
+_
+
 ![Image from the paper](images/modelling_ooce.png)
 
 Earlier this year, __Philosophical Transactions B__ published a special issue called ["The Evolution of Collective Intelligence"](https://royalsocietypublishing.org/rstb/issue/381/1948). In its typical style, this attracted authors from numerous disciplines, spanning across primatology, computer science, evolutionary biology, psychology, mathematics, economics, and many more. Though you could make a case for most of these papers being interesting to ALifers, the title of one particular paper, [``Modelling the emergence of open-ended cultural evolution''](https://royalsocietypublishing.org/rstb/article/381/1948/20250255/481368/Modelling-the-emergence-of-open-ended-cultural) stuck out to us! It is authored by James Winters and Mathieu Charbonneau. 
