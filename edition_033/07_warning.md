@@ -15,7 +15,7 @@ Warn your colleagues and students if you can; I have emailed Springer demanding 
 The second example is a journal that contacted me by email because they wanted to be featured in the newsletter.
 They were looking for contributions for a special edition with a theme relevant to the community: "Computational models of emergence and simulation in education."
 There were a number of red flags pointed by the Newsletter team, for which I got no satisfactory response when I asked about it:
-- Deadline for submissions the 25th of December, publication date the 30th of December, including peer review and revisions. What kind of "peer review" happens in 5 days? None.
+- Deadline for submissions the 25th of December, publication date the 30th of December, including peer review and revisions. (What kind of "peer review" happens in 5 days? None.)
 - Only 1 previously published issue
 - In that issue, papers of atrocious quality, including one where the bibliography was exclusively self citations.
 
