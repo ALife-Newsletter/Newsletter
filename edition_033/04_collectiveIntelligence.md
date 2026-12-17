@@ -1,5 +1,4 @@
-# Bacteria Murmurations and Special Collective Intelligence Issue of PhilTransB
-
+# Bacteria Murmurations
 _Shared by Lana_
 
 Let me start with this mesmerizing video of bacteria swimming like a flock of starlings:
