@@ -2,7 +2,9 @@
 
 _Shared by Lana_
 
-I'll admit the title is alarming, but I'd like to bring two sad examples to the attention of the community.
+Have you ever encountered a scam aimed at researchers? I have, plenty of times! You have the classic "We have read your excellent paper, please send it to our expensive journal on an unrelated topic" emails. And I once almost sent money to a colleague stuck at the airport during the Covid travel restrictions (...it wasn't her).
+
+Today I'd like to bring up two recent examples of less-than-stellar behavior to the attention of the community.
 
 The first is a book, published by the reputable publisher Springer. I won't put a direct link, because I think this book should not exist, but here is an image:
 
@@ -10,7 +12,7 @@ The first is a book, published by the reputable publisher Springer. I won't put 
 
 This book was written by someone with no relevant publications or credentials related to ALife, and does not appear to have been validated by an editor or even just checked for typos. It contains outright nonsense, such as unicorns as an example of "artificial life", does not engage with the ALife literature except for some recent papers, and conflates soft ALife with the entirety of the field.
 Yet, it preys on the name of our field, so that someone hearing about ALife and looking for an authoritative book might see this recent publication with the Springer seal of approval, pay a ridiculous amount of money, and conclude that the community is as shallow as this book.
-Warn your colleagues and students if you can; I have emailed Springer demanding that they remove this nonsense and review their editorial process but I doubt they'll do anything about it.
+Warn your colleagues and students if you can; I have emailed Springer demanding that they remove this nonsense and review their editorial process but I doubt they'll do anything about it. Springer might be a big name, but that doesn't mean their brand is trustworthy.
 
 The second example is a journal that contacted me by email because they wanted to be featured in the newsletter.
 They were looking for contributions for a special edition with a theme relevant to the community: "Computational models of emergence and simulation in education."
