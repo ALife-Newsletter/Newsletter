@@ -1,7 +1,6 @@
 ## Paper Highlight - Modelling the emergence of open-ended cultural evolution (Winters & Charbonneau), Phil. Trans. B
 
-_Shared by: the team - Writeup: Imy
-_
+_Shared by: the team - Writeup: Imy_
 
 ![Image from the paper](images/modelling_ooce.png)
 
